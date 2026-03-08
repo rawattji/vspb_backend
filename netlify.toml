@@ -1,0 +1,12 @@
+[build]
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/pipelines/parse"
+  to = "/.netlify/functions/parse_pipeline"
+  status = 200
+
+[[redirects]]
+  from = "/"
+  to = "/.netlify/functions/health"
+  status = 200
